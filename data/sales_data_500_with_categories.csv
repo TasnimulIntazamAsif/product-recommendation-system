@@ -1,0 +1,513 @@
+product_id,product_name,unit_price,total_bill,timestamp,category
+11,Projector,443.0,34.0,2026-10-07,Electronics
+13,Tablet,34.0,208.0,2026-09-17,Office Supplies
+21,Headphones,516.0,339.0,2026-04-18,Electronics
+8,Webcam Stand,287.0,1076.0,2026-01-19,Sports Equipment
+8,Speakers,35.0,1280.0,2026-10-23,Electronics
+4,External SSD,208.0,900.0,2026-11-02,Electronics
+15,Charger,516.0,450.0,2026-06-20,Office Supplies
+28,Laptop,617.0,1113.0,2026-11-27,Fashion
+11,Headphones,450.0,208.0,2026-07-14,Office Supplies
+11,Bluetooth Speaker,450.0,1050.0,2026-01-12,Electronics
+1,Smart Home Device,227.0,742.0,2026-07-14,Sports Equipment
+17,Flash Drive,310.0,1329.0,2026-10-10,Home Appliances
+15,Headphones,35.0,516.0,2026-07-01,Home Appliances
+20,Power Bank,208.0,3236.0,2026-11-01,Electronics
+6,Smartphone Case,287.0,1392.0,2026-05-24,Fashion
+24,Webcam Stand,617.0,804.0,2026-11-12,Office Supplies
+22,Laptop,580.0,1920.0,2026-07-01,Fashion
+28,Tablet Stand,340.0,989.0,2026-01-30,Office Supplies
+25,Smartwatch,580.0,833.0,2026-03-25,Home Appliances
+15,Keyboard Stand,208.0,1618.0,2026-06-15,Office Supplies
+9,Printer,617.0,900.0,2026-10-11,Electronics
+14,Bluetooth Earphones,654.0,611.0,2026-10-08,Electronics
+18,Power Bank,809.0,340.0,2026-04-06,Fashion
+26,Headphones,310.0,574.0,2026-09-23,Home Appliances
+17,Webcam Stand,580.0,516.0,2026-10-25,Office Supplies
+18,Mouse,580.0,1392.0,2026-10-23,Home Appliances
+5,Tablet Stand,525.0,742.0,2026-08-13,Home Appliances
+20,Router,617.0,242.0,2026-11-29,Home Appliances
+20,USB Cable,152.0,454.0,2026-12-27,Home Appliances
+9,Phone,549.0,1113.0,2026-02-11,Office Supplies
+11,Laptop,611.0,1978.0,2026-10-30,Home Appliances
+24,Hard Drive,443.0,70.0,2026-09-03,Fashion
+22,Camera,501.0,1113.0,2026-07-27,Fashion
+1,Power Bank,809.0,3956.0,2026-08-25,Home Appliances
+18,USB Cable,348.0,501.0,2026-01-22,Office Supplies
+6,Router,35.0,1350.0,2026-07-04,Electronics
+27,Wireless Mouse,833.0,1050.0,2026-08-30,Electronics
+2,Flash Drive,538.0,617.0,2026-12-29,Fashion
+15,Wireless Mouse,580.0,624.0,2026-10-10,Sports Equipment
+29,Bluetooth Earphones,287.0,152.0,2026-02-10,Home Appliances
+26,Power Bank,525.0,35.0,2026-12-02,Home Appliances
+21,Game Controller,833.0,861.0,2026-06-11,Fashion
+14,Smartphone Case,208.0,538.0,2026-06-09,Home Appliances
+5,Camera,640.0,2320.0,2026-03-30,Home Appliances
+6,Game Controller,340.0,1020.0,2026-11-18,Fashion
+6,Smartphone Case,549.0,3332.0,2026-01-12,Electronics
+30,Smartwatch,35.0,484.0,2026-03-14,Electronics
+22,PC Case,833.0,549.0,2026-03-17,Office Supplies
+30,Webcam,113.0,1978.0,2026-12-12,Home Appliances
+18,Printer,549.0,1098.0,2026-07-20,Fashion
+14,Bluetooth Speaker,516.0,549.0,2026-01-10,Fashion
+10,Monitor,99.0,1113.0,2026-12-18,Fashion
+14,Laptop Sleeve,35.0,654.0,2026-08-14,Fashion
+13,Tablet Stand,242.0,304.0,2026-06-25,Fashion
+30,Game Controller,152.0,484.0,2026-10-03,Office Supplies
+3,Webcam,538.0,1851.0,2026-02-08,Office Supplies
+30,External SSD,525.0,833.0,2026-03-01,Home Appliances
+6,Mouse,152.0,198.0,2026-03-07,Fashion
+29,Charger,152.0,136.0,2026-11-17,Sports Equipment
+8,Laptop Sleeve,208.0,806.0,2026-05-04,Sports Equipment
+12,Headphones,549.0,1002.0,2026-06-13,Sports Equipment
+13,Smart Home Device,99.0,1614.0,2026-06-08,Sports Equipment
+11,Tablet Stand,310.0,608.0,2026-02-26,Electronics
+12,Printer,403.0,574.0,2026-03-19,Office Supplies
+1,Headphones,989.0,1234.0,2026-07-13,Sports Equipment
+17,Smartwatch,310.0,1360.0,2026-10-12,Sports Equipment
+16,Laptop Sleeve,611.0,340.0,2026-01-15,Office Supplies
+11,Camera,580.0,640.0,2026-01-12,Sports Equipment
+13,Printer,611.0,1160.0,2026-04-11,Sports Equipment
+18,External SSD,208.0,1032.0,2026-06-05,Office Supplies
+11,Webcam Stand,809.0,654.0,2026-12-06,Electronics
+28,External SSD,833.0,105.0,2026-05-05,Sports Equipment
+12,Speakers,403.0,2444.0,2026-12-25,Electronics
+6,USB Cable,371.0,1148.0,2026-10-07,Electronics
+9,Webcam Stand,348.0,1614.0,2026-04-20,Electronics
+16,Keyboard,113.0,861.0,2026-11-30,Electronics
+4,Webcam,403.0,1113.0,2026-12-23,Office Supplies
+3,Mouse,516.0,1962.0,2026-05-26,Electronics
+28,Bluetooth Speaker,99.0,339.0,2026-08-04,Home Appliances
+16,Keyboard,443.0,1209.0,2026-06-11,Sports Equipment
+24,Keyboard Stand,34.0,140.0,2026-05-08,Fashion
+27,Mouse,443.0,1044.0,2026-11-10,Sports Equipment
+26,Smart Home Device,403.0,833.0,2026-11-28,Fashion
+30,Smartphone Case,348.0,456.0,2026-05-30,Fashion
+25,Webcam,443.0,456.0,2026-02-05,Office Supplies
+12,Charger,525.0,968.0,2026-06-22,Sports Equipment
+11,Power Bank,348.0,968.0,2026-01-22,Office Supplies
+5,Laptop Sleeve,242.0,1206.0,2026-07-25,Electronics
+25,Tablet,617.0,2560.0,2026-05-07,Sports Equipment
+18,Wireless Mouse,516.0,1160.0,2026-12-02,Home Appliances
+19,USB Cable,516.0,608.0,2026-12-22,Home Appliances
+23,Webcam Stand,525.0,140.0,2026-08-05,Electronics
+23,Game Controller,310.0,2064.0,2026-04-06,Home Appliances
+6,Router,450.0,136.0,2026-06-13,Fashion
+22,Charger,549.0,809.0,2026-05-28,Fashion
+18,Camera,287.0,208.0,2026-01-18,Fashion
+26,Webcam Stand,35.0,113.0,2026-10-21,Fashion
+6,Printer,113.0,1548.0,2026-07-14,Sports Equipment
+4,Power Bank,833.0,1962.0,2026-05-31,Electronics
+12,Camera,617.0,1666.0,2026-12-31,Fashion
+19,Speakers,34.0,35.0,2026-05-03,Fashion
+29,Bluetooth Earphones,34.0,456.0,2026-07-06,Electronics
+27,Camera,402.0,1612.0,2026-05-29,Electronics
+29,Keyboard,287.0,2560.0,2026-04-14,Electronics
+2,Router,152.0,640.0,2026-08-31,Fashion
+17,Mouse,348.0,900.0,2026-08-19,Office Supplies
+11,Tablet Stand,654.0,1032.0,2026-07-25,Fashion
+11,Projector,34.0,2004.0,2026-07-17,Home Appliances
+21,Mouse,99.0,696.0,2026-12-03,Home Appliances
+16,Power Bank,242.0,611.0,2026-03-28,Fashion
+2,Keyboard,611.0,2064.0,2026-05-22,Sports Equipment
+2,Charger,402.0,1833.0,2026-11-13,Home Appliances
+23,Router,580.0,456.0,2026-07-18,Home Appliances
+8,Webcam Stand,340.0,416.0,2026-02-15,Office Supplies
+13,Webcam,310.0,2100.0,2026-10-15,Fashion
+10,Printer,403.0,1148.0,2026-01-15,Home Appliances
+8,Laptop,654.0,624.0,2026-02-13,Electronics
+30,Keyboard Stand,516.0,1240.0,2026-06-18,Fashion
+4,Charger,617.0,2560.0,2026-11-06,Fashion
+15,Printer,516.0,3332.0,2026-02-13,Electronics
+30,Webcam Stand,640.0,742.0,2026-04-08,Fashion
+1,Phone,310.0,3332.0,2026-09-18,Sports Equipment
+11,Webcam Stand,34.0,348.0,2026-04-19,Home Appliances
+7,Smart Home Device,242.0,70.0,2026-10-10,Home Appliances
+17,Mouse,287.0,2560.0,2026-12-09,Office Supplies
+27,Game Controller,371.0,3236.0,2026-04-14,Fashion
+20,Phone,611.0,611.0,2026-09-13,Office Supplies
+24,Laptop,501.0,1978.0,2026-07-25,Home Appliances
+18,Bluetooth Earphones,34.0,1833.0,2026-12-01,Electronics
+22,Laptop Sleeve,113.0,1209.0,2026-02-12,Office Supplies
+29,Bluetooth Speaker,989.0,680.0,2026-12-19,Electronics
+22,Webcam,402.0,968.0,2026-09-02,Electronics
+12,Projector,501.0,1612.0,2026-10-14,Office Supplies
+9,Router,208.0,930.0,2026-12-21,Office Supplies
+5,Webcam Stand,348.0,1206.0,2026-09-30,Office Supplies
+10,Power Bank,989.0,1044.0,2026-03-24,Sports Equipment
+4,Bluetooth Earphones,340.0,99.0,2026-04-20,Electronics
+5,Keyboard Stand,989.0,105.0,2026-07-09,Sports Equipment
+28,Projector,310.0,617.0,2026-10-15,Electronics
+28,Webcam Stand,152.0,696.0,2026-09-08,Fashion
+10,Smartphone Case,443.0,2004.0,2026-07-31,Home Appliances
+11,Power Bank,208.0,102.0,2026-10-18,Fashion
+21,Phone,287.0,396.0,2026-05-13,Fashion
+24,Mouse,833.0,2616.0,2026-07-20,Sports Equipment
+10,Tablet Stand,833.0,624.0,2026-10-12,Electronics
+28,Bluetooth Speaker,403.0,339.0,2026-11-22,Office Supplies
+8,Hard Drive,35.0,304.0,2026-04-05,Home Appliances
+2,Smart Home Device,833.0,152.0,2026-10-05,Home Appliances
+23,Laptop,152.0,989.0,2026-11-21,Office Supplies
+8,External SSD,403.0,2152.0,2026-08-07,Fashion
+16,Hard Drive,525.0,726.0,2026-03-30,Office Supplies
+27,Phone,348.0,198.0,2026-03-13,Electronics
+22,USB Cable,348.0,198.0,2026-09-04,Fashion
+5,External SSD,340.0,304.0,2026-05-09,Fashion
+27,Printer,989.0,484.0,2026-07-31,Sports Equipment
+25,Phone,340.0,416.0,2026-12-09,Office Supplies
+29,Bluetooth Earphones,443.0,113.0,2026-04-06,Sports Equipment
+3,Laptop,549.0,227.0,2026-03-16,Electronics
+12,Webcam,287.0,227.0,2026-02-23,Electronics
+13,Phone,242.0,1647.0,2026-12-10,Fashion
+13,Printer,34.0,608.0,2026-02-23,Sports Equipment
+10,Hard Drive,525.0,484.0,2026-08-06,Office Supplies
+4,Flash Drive,538.0,1350.0,2026-01-16,Electronics
+9,Webcam,340.0,68.0,2026-04-09,Electronics
+22,Charger,580.0,833.0,2026-01-20,Home Appliances
+24,Keyboard Stand,34.0,1614.0,2026-02-15,Fashion
+23,Charger,371.0,403.0,2026-07-12,Sports Equipment
+27,External SSD,538.0,304.0,2026-02-27,Electronics
+2,Webcam,348.0,742.0,2026-04-21,Electronics
+19,Smartwatch,242.0,3236.0,2026-05-09,Home Appliances
+1,Webcam Stand,348.0,1666.0,2026-12-03,Home Appliances
+25,Power Bank,640.0,833.0,2026-07-13,Home Appliances
+29,Smartwatch,35.0,806.0,2026-12-06,Electronics
+7,Keyboard,549.0,136.0,2026-11-22,Electronics
+17,Camera,611.0,2196.0,2026-01-08,Electronics
+3,Webcam Stand,640.0,403.0,2026-01-29,Fashion
+20,Projector,611.0,456.0,2026-04-22,Fashion
+20,PC Case,348.0,1308.0,2026-06-10,Electronics
+21,Bluetooth Speaker,310.0,1608.0,2026-05-11,Electronics
+30,Smart Home Device,227.0,484.0,2026-07-07,Fashion
+3,Router,348.0,1032.0,2026-06-12,Office Supplies
+3,Router,152.0,105.0,2026-07-16,Office Supplies
+17,Phone,516.0,1240.0,2026-12-30,Office Supplies
+7,Game Controller,501.0,574.0,2026-07-23,Office Supplies
+27,Webcam Stand,34.0,1484.0,2026-07-31,Sports Equipment
+26,Printer,809.0,525.0,2026-04-19,Fashion
+14,Webcam Stand,152.0,208.0,2026-10-03,Home Appliances
+17,Laptop Sleeve,403.0,1076.0,2026-03-14,Electronics
+18,Bluetooth Earphones,113.0,968.0,2026-06-16,Sports Equipment
+13,Smartphone Case,654.0,696.0,2026-09-17,Electronics
+20,Smart Home Device,208.0,2616.0,2026-08-31,Electronics
+29,External SSD,989.0,608.0,2026-10-02,Fashion
+20,Tablet,654.0,1614.0,2026-04-12,Home Appliances
+21,Bluetooth Speaker,501.0,930.0,2026-06-22,Office Supplies
+27,Printer,549.0,2427.0,2026-06-20,Sports Equipment
+18,Webcam,549.0,696.0,2026-05-21,Sports Equipment
+4,Smartwatch,113.0,1614.0,2026-07-07,Home Appliances
+1,Camera,371.0,456.0,2026-03-27,Electronics
+18,Hard Drive,371.0,443.0,2026-02-21,Fashion
+1,Monitor,640.0,2004.0,2026-04-21,Office Supplies
+26,USB Cable,450.0,1392.0,2026-12-31,Electronics
+26,External SSD,99.0,1503.0,2026-12-08,Sports Equipment
+13,Projector,34.0,1148.0,2026-02-12,Office Supplies
+20,Wireless Mouse,402.0,371.0,2026-07-30,Fashion
+20,Router,99.0,242.0,2026-07-19,Office Supplies
+23,Camera,340.0,2499.0,2026-10-25,Fashion
+10,Router,227.0,580.0,2026-12-12,Office Supplies
+27,PC Case,516.0,396.0,2026-08-28,Fashion
+11,Laptop,833.0,1098.0,2026-04-25,Office Supplies
+9,Bluetooth Speaker,227.0,2468.0,2026-01-26,Electronics
+9,Flash Drive,402.0,198.0,2026-10-26,Electronics
+5,Headphones,208.0,2967.0,2026-03-18,Electronics
+26,Tablet,640.0,680.0,2026-05-17,Office Supplies
+1,Keyboard Stand,310.0,501.0,2026-01-20,Electronics
+17,Mouse,501.0,1484.0,2026-07-30,Electronics
+22,Monitor,611.0,198.0,2026-08-28,Office Supplies
+2,Tablet,549.0,1392.0,2026-02-08,Home Appliances
+24,Game Controller,402.0,681.0,2026-09-25,Electronics
+13,Smartwatch,516.0,105.0,2026-07-26,Fashion
+9,Keyboard,450.0,99.0,2026-09-24,Office Supplies
+29,Tablet Stand,809.0,1851.0,2026-06-03,Electronics
+4,Laptop Sleeve,538.0,416.0,2026-02-11,Fashion
+5,Laptop,287.0,1647.0,2026-01-11,Sports Equipment
+11,Tablet,640.0,227.0,2026-10-21,Home Appliances
+24,Keyboard Stand,35.0,1360.0,2026-04-08,Electronics
+19,Smartwatch,450.0,2444.0,2026-10-02,Fashion
+21,Tablet Stand,809.0,1329.0,2026-08-18,Sports Equipment
+3,Keyboard Stand,403.0,1050.0,2026-08-08,Electronics
+12,Wireless Mouse,450.0,287.0,2026-03-06,Electronics
+26,Webcam,833.0,1234.0,2026-12-21,Office Supplies
+19,Smartwatch,310.0,549.0,2026-08-20,Home Appliances
+19,Charger,654.0,1020.0,2026-11-24,Electronics
+13,PC Case,833.0,227.0,2026-02-21,Electronics
+28,Bluetooth Earphones,152.0,152.0,2026-09-20,Electronics
+7,Phone,640.0,2427.0,2026-09-24,Sports Equipment
+15,Webcam Stand,538.0,70.0,2026-12-25,Fashion
+23,PC Case,525.0,105.0,2026-11-13,Office Supplies
+7,Hard Drive,833.0,833.0,2026-11-20,Office Supplies
+26,Smartphone Case,443.0,2499.0,2026-06-03,Sports Equipment
+8,Flash Drive,227.0,403.0,2026-12-24,Fashion
+5,Keyboard,208.0,1044.0,2026-05-20,Office Supplies
+21,Webcam,310.0,1360.0,2026-02-20,Sports Equipment
+14,Charger,640.0,908.0,2026-04-27,Electronics
+4,Laptop,287.0,1329.0,2026-02-15,Home Appliances
+23,Wireless Mouse,403.0,1666.0,2026-11-05,Electronics
+10,Smartphone Case,99.0,989.0,2026-03-29,Electronics
+20,Webcam Stand,340.0,1392.0,2026-07-27,Electronics
+15,Flash Drive,443.0,1160.0,2026-09-26,Home Appliances
+18,Monitor,310.0,443.0,2026-03-30,Electronics
+20,Bluetooth Earphones,403.0,2616.0,2026-04-28,Sports Equipment
+13,Flash Drive,310.0,1772.0,2026-02-23,Electronics
+29,Webcam,989.0,726.0,2026-04-26,Office Supplies
+8,External SSD,611.0,227.0,2026-04-28,Office Supplies
+9,Printer,152.0,68.0,2026-09-17,Home Appliances
+16,Game Controller,403.0,620.0,2026-03-16,Electronics
+19,Charger,611.0,1002.0,2026-11-01,Fashion
+16,Tablet,549.0,501.0,2026-01-07,Office Supplies
+7,Bluetooth Speaker,287.0,1666.0,2026-05-02,Electronics
+14,USB Cable,310.0,742.0,2026-01-11,Fashion
+28,External SSD,152.0,900.0,2026-12-14,Electronics
+14,Smart Home Device,242.0,1920.0,2026-08-03,Office Supplies
+25,Smart Home Device,611.0,624.0,2026-10-06,Home Appliances
+27,Laptop,99.0,538.0,2026-01-28,Office Supplies
+4,Power Bank,443.0,640.0,2026-08-23,Home Appliances
+26,Headphones,403.0,804.0,2026-11-09,Electronics
+15,Printer,501.0,456.0,2026-01-26,Sports Equipment
+3,Smartwatch,580.0,2320.0,2026-02-23,Home Appliances
+5,Smartphone Case,208.0,832.0,2026-01-29,Electronics
+1,Webcam Stand,443.0,1666.0,2026-12-19,Electronics
+3,Projector,348.0,1234.0,2026-06-13,Home Appliances
+15,Mouse,516.0,726.0,2026-09-27,Electronics
+24,Game Controller,287.0,1833.0,2026-11-30,Sports Equipment
+27,Laptop Sleeve,501.0,1740.0,2026-02-04,Electronics
+8,Tablet,611.0,443.0,2026-10-13,Electronics
+29,Webcam Stand,208.0,450.0,2026-12-14,Electronics
+4,Smart Home Device,640.0,484.0,2026-09-30,Office Supplies
+2,Charger,809.0,501.0,2026-07-27,Home Appliances
+29,Laptop Sleeve,450.0,1740.0,2026-08-26,Electronics
+24,Monitor,538.0,1575.0,2026-04-03,Sports Equipment
+24,Phone,242.0,833.0,2026-06-22,Fashion
+10,Smartwatch,113.0,2320.0,2026-03-20,Home Appliances
+4,Smart Home Device,371.0,1308.0,2026-04-20,Electronics
+3,Tablet,549.0,2064.0,2026-08-05,Electronics
+2,Headphones,443.0,806.0,2026-12-24,Sports Equipment
+25,Router,34.0,968.0,2026-04-16,Electronics
+17,Smart Home Device,611.0,640.0,2026-02-16,Home Appliances
+23,Smartwatch,611.0,1160.0,2026-06-30,Electronics
+21,Mouse,287.0,900.0,2026-03-05,Fashion
+24,PC Case,402.0,1280.0,2026-09-03,Home Appliances
+20,Power Bank,501.0,1548.0,2026-09-01,Home Appliances
+23,Tablet,310.0,1575.0,2026-11-16,Electronics
+13,Laptop Sleeve,989.0,2560.0,2026-03-28,Electronics
+5,Bluetooth Speaker,580.0,371.0,2026-08-05,Sports Equipment
+30,Hard Drive,35.0,1206.0,2026-01-07,Fashion
+21,Phone,113.0,1160.0,2026-10-05,Electronics
+30,Power Bank,310.0,297.0,2026-12-03,Office Supplies
+9,USB Cable,310.0,113.0,2026-07-29,Electronics
+25,Game Controller,580.0,624.0,2026-06-18,Electronics
+29,Tablet,443.0,68.0,2026-11-26,Fashion
+25,Power Bank,525.0,968.0,2026-05-18,Fashion
+28,Smartphone Case,989.0,886.0,2026-11-02,Sports Equipment
+22,Phone,310.0,113.0,2026-08-18,Fashion
+6,Smart Home Device,443.0,136.0,2026-11-04,Electronics
+5,Router,35.0,456.0,2026-06-10,Electronics
+25,Laptop,99.0,297.0,2026-01-01,Electronics
+10,Wireless Mouse,287.0,102.0,2026-08-24,Fashion
+8,Keyboard,580.0,968.0,2026-07-07,Fashion
+7,Flash Drive,371.0,1234.0,2026-01-04,Sports Equipment
+7,Charger,450.0,452.0,2026-05-12,Home Appliances
+6,Smartwatch,443.0,1484.0,2026-08-06,Sports Equipment
+21,Bluetooth Speaker,809.0,516.0,2026-09-17,Office Supplies
+29,Laptop,525.0,3236.0,2026-01-01,Electronics
+20,Charger,371.0,1740.0,2026-03-12,Fashion
+3,Charger,516.0,68.0,2026-06-27,Fashion
+19,Projector,402.0,1032.0,2026-07-08,Office Supplies
+22,Keyboard Stand,403.0,1222.0,2026-10-18,Office Supplies
+15,Game Controller,402.0,2427.0,2026-01-08,Home Appliances
+4,Headphones,580.0,2499.0,2026-09-10,Fashion
+28,External SSD,501.0,1350.0,2026-10-19,Office Supplies
+12,Webcam,340.0,1209.0,2026-09-01,Home Appliances
+6,Smart Home Device,538.0,1548.0,2026-05-03,Electronics
+19,Projector,113.0,908.0,2026-10-26,Fashion
+4,Smartwatch,208.0,2967.0,2026-10-10,Home Appliances
+15,USB Cable,242.0,1614.0,2026-02-01,Sports Equipment
+9,Keyboard,989.0,861.0,2026-11-30,Electronics
+5,Hard Drive,99.0,2499.0,2026-05-26,Sports Equipment
+13,Router,640.0,454.0,2026-06-05,Electronics
+23,Camera,35.0,1020.0,2026-01-16,Fashion
+26,Bluetooth Earphones,809.0,3332.0,2026-12-21,Electronics
+18,Keyboard,443.0,1800.0,2026-02-16,Electronics
+30,Phone,443.0,1148.0,2026-09-08,Sports Equipment
+30,Headphones,310.0,538.0,2026-07-06,Electronics
+5,Laptop,538.0,226.0,2026-01-31,Office Supplies
+25,Phone,403.0,1920.0,2026-09-17,Home Appliances
+16,Speakers,371.0,340.0,2026-01-17,Fashion
+27,Smart Home Device,208.0,1209.0,2026-02-08,Office Supplies
+19,Webcam Stand,538.0,617.0,2026-10-31,Electronics
+14,Smartphone Case,450.0,549.0,2026-02-08,Office Supplies
+25,Webcam,371.0,1148.0,2026-05-12,Fashion
+30,Wireless Mouse,443.0,1800.0,2026-01-30,Sports Equipment
+16,Bluetooth Speaker,501.0,340.0,2026-06-07,Sports Equipment
+27,Projector,340.0,1800.0,2026-10-05,Office Supplies
+15,Game Controller,402.0,371.0,2026-07-22,Sports Equipment
+22,PC Case,371.0,1618.0,2026-03-07,Home Appliances
+4,Laptop Sleeve,617.0,608.0,2026-04-18,Sports Equipment
+7,Camera,403.0,140.0,2026-09-25,Office Supplies
+16,Smartphone Case,35.0,2100.0,2026-08-10,Fashion
+24,Bluetooth Speaker,617.0,1222.0,2026-10-19,Electronics
+22,Hard Drive,208.0,34.0,2026-01-18,Electronics
+21,Wireless Mouse,989.0,1350.0,2026-03-31,Home Appliances
+22,Flash Drive,208.0,1392.0,2026-06-30,Fashion
+21,Wireless Mouse,580.0,208.0,2026-09-12,Home Appliances
+8,Headphones,227.0,1978.0,2026-09-10,Fashion
+17,Phone,654.0,1851.0,2026-09-14,Electronics
+16,Flash Drive,113.0,136.0,2026-12-12,Fashion
+27,Webcam,227.0,198.0,2026-03-28,Home Appliances
+23,External SSD,549.0,1666.0,2026-03-31,Office Supplies
+10,Webcam,833.0,2967.0,2026-08-25,Office Supplies
+10,Laptop Sleeve,340.0,580.0,2026-03-11,Electronics
+27,USB Cable,208.0,2444.0,2026-02-13,Electronics
+2,Keyboard Stand,208.0,1800.0,2026-07-19,Electronics
+30,Laptop,538.0,402.0,2026-06-01,Sports Equipment
+9,External SSD,549.0,611.0,2026-03-27,Office Supplies
+17,Projector,242.0,34.0,2026-01-19,Office Supplies
+11,Game Controller,310.0,1209.0,2026-04-11,Fashion
+10,Printer,809.0,861.0,2026-04-05,Office Supplies
+22,Charger,809.0,968.0,2026-09-11,Home Appliances
+25,Bluetooth Earphones,538.0,1647.0,2026-12-23,Fashion
+17,Hard Drive,99.0,1222.0,2026-01-30,Electronics
+4,Keyboard,538.0,1360.0,2026-09-06,Office Supplies
+16,USB Cable,287.0,1851.0,2026-02-02,Electronics
+20,Power Bank,227.0,501.0,2026-08-17,Office Supplies
+15,Printer,371.0,680.0,2026-01-12,Sports Equipment
+25,Power Bank,403.0,34.0,2026-04-28,Office Supplies
+27,Headphones,443.0,2196.0,2026-12-16,Office Supplies
+21,Webcam,549.0,525.0,2026-06-04,Office Supplies
+5,Wireless Mouse,340.0,1113.0,2026-09-03,Electronics
+6,External SSD,833.0,1614.0,2026-11-28,Office Supplies
+17,Speakers,208.0,396.0,2026-09-04,Home Appliances
+1,Wireless Mouse,99.0,340.0,2026-01-29,Home Appliances
+25,Keyboard Stand,348.0,1484.0,2026-06-10,Electronics
+19,Keyboard,640.0,113.0,2026-08-23,Sports Equipment
+4,Tablet Stand,611.0,742.0,2026-07-09,Electronics
+17,Bluetooth Speaker,516.0,861.0,2026-04-27,Electronics
+9,PC Case,450.0,1484.0,2026-09-28,Electronics
+24,Power Bank,34.0,574.0,2026-09-15,Fashion
+2,Printer,348.0,454.0,2026-06-29,Electronics
+8,Game Controller,152.0,832.0,2026-06-21,Fashion
+15,Router,152.0,140.0,2026-10-01,Office Supplies
+7,Headphones,525.0,1050.0,2026-09-16,Fashion
+27,Wireless Mouse,402.0,348.0,2026-05-15,Electronics
+6,Hard Drive,242.0,1222.0,2026-06-20,Sports Equipment
+1,Flash Drive,640.0,136.0,2026-07-29,Sports Equipment
+15,Camera,525.0,1002.0,2026-08-24,Fashion
+23,Router,113.0,35.0,2026-07-05,Fashion
+26,Keyboard Stand,208.0,297.0,2026-12-30,Office Supplies
+7,Wireless Mouse,34.0,726.0,2026-04-05,Home Appliances
+29,Hard Drive,443.0,198.0,2026-01-11,Fashion
+30,External SSD,833.0,208.0,2026-03-09,Home Appliances
+25,Wireless Mouse,340.0,1503.0,2026-07-29,Sports Equipment
+17,Monitor,833.0,696.0,2026-07-15,Office Supplies
+2,Projector,443.0,620.0,2026-04-08,Sports Equipment
+27,Mouse,208.0,227.0,2026-04-03,Electronics
+9,Headphones,99.0,396.0,2026-01-22,Sports Equipment
+29,Charger,833.0,1280.0,2026-06-21,Electronics
+9,Speakers,310.0,1240.0,2026-05-14,Home Appliances
+13,Smartwatch,833.0,2196.0,2026-01-25,Electronics
+6,Tablet Stand,34.0,102.0,2026-07-04,Sports Equipment
+6,Power Bank,348.0,136.0,2026-03-26,Home Appliances
+20,Power Bank,242.0,809.0,2026-02-24,Office Supplies
+20,Laptop,99.0,297.0,2026-09-08,Sports Equipment
+21,Tablet Stand,99.0,1647.0,2026-05-24,Office Supplies
+3,External SSD,371.0,2427.0,2026-12-17,Fashion
+17,Tablet Stand,287.0,70.0,2026-06-16,Fashion
+17,Tablet,809.0,1002.0,2026-08-12,Fashion
+12,Webcam,348.0,1800.0,2026-08-08,Electronics
+16,Bluetooth Earphones,443.0,105.0,2026-06-28,Sports Equipment
+15,Flash Drive,654.0,102.0,2026-04-29,Sports Equipment
+13,Laptop Sleeve,287.0,402.0,2026-09-22,Electronics
+23,Webcam,152.0,2560.0,2026-05-30,Office Supplies
+1,Router,403.0,242.0,2026-08-03,Office Supplies
+17,Smart Home Device,549.0,1772.0,2026-07-16,Office Supplies
+3,Bluetooth Earphones,450.0,1148.0,2026-02-11,Fashion
+26,Phone,287.0,680.0,2026-02-22,Sports Equipment
+15,Mouse,403.0,1098.0,2026-11-26,Electronics
+4,Printer,501.0,371.0,2026-09-08,Electronics
+4,Webcam,371.0,452.0,2026-10-22,Home Appliances
+18,Smart Home Device,450.0,1209.0,2026-09-28,Electronics
+17,Tablet,617.0,1076.0,2026-05-03,Sports Equipment
+19,Flash Drive,611.0,1503.0,2026-12-05,Electronics
+11,USB Cable,580.0,516.0,2026-09-23,Fashion
+20,Wireless Mouse,99.0,1222.0,2026-12-14,Fashion
+3,Router,402.0,416.0,2026-01-29,Electronics
+8,Power Bank,989.0,3332.0,2026-02-04,Electronics
+14,PC Case,242.0,371.0,2026-01-06,Sports Equipment
+26,Bluetooth Earphones,549.0,2444.0,2026-04-21,Electronics
+1,Power Bank,371.0,1666.0,2026-10-21,Fashion
+14,Router,35.0,538.0,2026-03-18,Home Appliances
+2,Tablet Stand,833.0,1978.0,2026-12-15,Electronics
+29,Smart Home Device,549.0,35.0,2026-05-27,Electronics
+23,Smartphone Case,501.0,198.0,2026-03-08,Sports Equipment
+4,Monitor,348.0,726.0,2026-01-08,Electronics
+24,Tablet,809.0,2499.0,2026-05-02,Sports Equipment
+27,Game Controller,99.0,1484.0,2026-12-06,Office Supplies
+29,Printer,516.0,1329.0,2026-06-24,Electronics
+19,Router,654.0,620.0,2026-06-28,Electronics
+6,Laptop,501.0,804.0,2026-03-26,Home Appliances
+25,Tablet Stand,371.0,102.0,2026-02-14,Fashion
+1,Laptop,340.0,608.0,2026-05-16,Electronics
+17,Bluetooth Earphones,242.0,1503.0,2026-12-09,Sports Equipment
+8,Keyboard,242.0,371.0,2026-01-16,Home Appliances
+19,Webcam,989.0,402.0,2026-11-29,Electronics
+21,Monitor,348.0,450.0,2026-07-14,Fashion
+1,Router,310.0,1209.0,2026-01-09,Electronics
+5,Webcam,580.0,456.0,2026-11-12,Office Supplies
+27,Laptop,809.0,1920.0,2026-11-30,Electronics
+16,Game Controller,443.0,310.0,2026-11-29,Electronics
+6,Smartwatch,525.0,1608.0,2026-11-23,Electronics
+8,Mouse,538.0,1234.0,2026-01-15,Sports Equipment
+13,Bluetooth Earphones,654.0,1209.0,2026-11-23,Office Supplies
+16,Hard Drive,340.0,1148.0,2026-04-12,Electronics
+30,Power Bank,34.0,1050.0,2026-08-14,Office Supplies
+3,Laptop,525.0,454.0,2026-10-05,Electronics
+19,Mouse,403.0,1666.0,2026-04-23,Office Supplies
+12,Game Controller,99.0,2064.0,2026-01-01,Electronics
+16,Keyboard Stand,538.0,2320.0,2026-09-23,Office Supplies
+27,Router,640.0,348.0,2026-07-27,Home Appliances
+11,Hard Drive,450.0,1772.0,2026-04-20,Sports Equipment
+10,Keyboard Stand,989.0,2064.0,2026-07-19,Electronics
+25,External SSD,99.0,1360.0,2026-11-02,Office Supplies
+20,Projector,549.0,680.0,2026-01-12,Home Appliances
+4,Game Controller,402.0,1962.0,2026-12-11,Office Supplies
+12,Game Controller,99.0,34.0,2026-07-07,Sports Equipment
+23,USB Cable,611.0,456.0,2026-06-03,Sports Equipment
+2,Smartphone Case,402.0,1209.0,2026-11-30,Office Supplies
+24,Laptop Sleeve,348.0,3332.0,2026-10-06,Sports Equipment
+22,External SSD,35.0,310.0,2026-06-20,Fashion
+19,USB Cable,833.0,930.0,2026-05-14,Office Supplies
+25,Hard Drive,833.0,624.0,2026-01-25,Fashion
+5,Headphones,833.0,516.0,2026-01-18,Office Supplies
+8,Laptop Sleeve,340.0,136.0,2026-07-09,Office Supplies
+7,External SSD,450.0,1044.0,2026-05-21,Fashion
+14,Keyboard,371.0,1234.0,2026-02-12,Home Appliances
+24,USB Cable,833.0,1962.0,2026-11-30,Office Supplies
+23,Laptop Sleeve,443.0,68.0,2026-10-11,Home Appliances
+3,External SSD,809.0,2004.0,2026-05-26,Home Appliances
+18,USB Cable,833.0,1350.0,2026-11-11,Electronics
+16,Projector,310.0,549.0,2026-11-15,Sports Equipment
+23,Laptop,348.0,525.0,2026-04-02,Home Appliances
+19,External SSD,450.0,1113.0,2026-06-28,Office Supplies
+19,Tablet Stand,516.0,396.0,2026-02-25,Electronics
+18,External SSD,989.0,140.0,2026-06-04,Fashion
+20,Tablet,654.0,340.0,2026-06-09,Electronics
+16,Bluetooth Speaker,516.0,681.0,2026-04-21,Home Appliances
+8,Webcam Stand,242.0,1484.0,2026-05-17,Electronics
+28,Game Controller,113.0,208.0,2026-08-20,Sports Equipment
+1,Keyboard,310.0,1666.0,2026-08-08,Home Appliances
+17,Router,152.0,1206.0,2026-03-09,Home Appliances
+12,Game Controller,113.0,1098.0,2026-10-29,Electronics
+30,Projector,402.0,454.0,2026-09-06,Electronics
+101,Apple,1.2,12.0,2026-03-01,Food
+102,Banana,0.5,5.0,2026-03-01,Food
+103,Rice,3.0,30.0,2026-03-01,Grocery
+104,Bread,1.5,7.5,2026-03-01,Grocery
+105,Milk,1.3,6.5,2026-03-01,Dairy
+106,Laptop,800.0,1600.0,2026-03-01,Electronics
+107,Smartphone,500.0,1000.0,2026-03-01,Electronics
+108,TV,400.0,800.0,2026-03-01,Electronics
+109,Cereal,4.0,8.0,2026-03-01,Food
+110,Cheese,5.0,15.0,2026-03-01,Dairy
+111,Eggs,2.0,6.0,2026-03-01,Food
+112,Chicken,10.0,20.0,2026-03-01,Food

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <h1>Product Recommendation System</h1>
+
+    <label for="productSelect">Select a Product:</label>
+    <select id="productSelect">
+        {% for product in products %}
+            <option value="{{ product['product_id'] }}">{{ product['product_name'] }}</option>
+        {% endfor %}
+    </select>
+
+    <button id="recommendButton">Recommend</button>
+
+    <h2>Recommended Products:</h2>
+    <ul id="recommendedProducts"></ul>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $('#recommendButton').click(function() {
+            let selectedProduct = $('#productSelect').val();
+
+            $.post('/recommend', {product_id: selectedProduct}, function(data) {
+                $('#recommendedProducts').empty();
+                if (data.error) {
+                    $('#recommendedProducts').append('<li>' + data.error + '</li>');
+                } else {
+                    data.forEach(function(item) {
+                        $('#recommendedProducts').append('<li>' + item['product_name'] + '</li>');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
